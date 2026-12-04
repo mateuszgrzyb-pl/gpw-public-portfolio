@@ -15,9 +15,14 @@ Niczego nie usuwam i nie poprawiam wstecz, także złych miesięcy.
 
 ## Wyniki
 
-| Stan na | Zwrot portfela | Zwrot WIG | CAGR portfela | CAGR WIG |
+| Data | Zwrot portfela od startu | Zwrot WIG od startu | XIRR portfela | XIRR WIG |
 |---|---:|---:|---:|---:|
-| – | – | – | – | – |
+| 2026-12-xx | 0,0% | 0,0% | – | – |
+
+Opis informacji z tabeli:
+- **Zwrot od startu:** ile urosła złotówka zainwestowana pierwszego dnia. Nowe wpłaty nie zmieniają wyniku, liczą się tylko zmiany cen, tak jak w indeksie giełdowym.
+  Dlatego można go wprost porównać ze zmianą WIG od tego samego dnia.
+- **XIRR:** średnioroczna stopa zwrotu z uwzględnieniem tego, kiedy i ile wpłaciłem. XIRR WIG to wynik, gdyby te same wpłaty, w te same dni, trafiły do WIG.
 
 ## Dane
 
